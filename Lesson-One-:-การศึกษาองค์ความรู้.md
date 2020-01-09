@@ -1,1 +1,7 @@
-เรื่องที่ศึกษา
+# Mobile application
+* 
+
+***
+
+# Hardware
+* 
