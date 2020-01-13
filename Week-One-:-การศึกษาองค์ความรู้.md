@@ -1,7 +1,6 @@
 # Mobile application
 การเขียน mobile app สามารถเขียนได้ 3 ทาง
-1. Native app เป็นการเขียนแอปบน platfrom เฉพาะทาง เช่น Android จะใช้ภาษา Java,Kotlin จะเขียนบนโปรแกรม Android studio หรือ Eclipse. IOS จะใช้ภาษา Object C, Swift จะเขียนบนโปรแกรม Xcode.
-
+1. Native app เป็นการเขียนแอปบน platfrom เฉพาะทาง เช่น Android จะใช้ภาษา Java,Kotlin จะเขียนบนโปรแกรม Android studio หรือ Eclipse. IOS จะใช้ภาษา Object C, Swift จะเขียนบนโปรแกรม Xcode. ข้อดีของ Native app คือมีพวกฟังก์ชั่นต่างๆให้เลือกใช้มากมายทำให้สามารถเขียนแอปได้อย่างมีประสิทธิภาพ. ข้อเสียคือแอปสามารถใช้ได้แค่กับ platform นั้นๆที่สนับสนุน 
 
 ***
 
