@@ -21,6 +21,11 @@
 
 ![](https://cu.lnwfile.com/8y39qb.jpg)
 
+ **GSM, GPRS & GPS Module**
+
+ A9G
+
+![](https://www.elecrow.com/pub/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/a/9/a9g_development_board_1.jpg)
 
 
   1.Arduino Uno R3 R เป็นบอร์ด Arduino ที่ได้รับความนิยมมากที่สุด เนื่องจากราคาไม่แพง ส่วนใหญ่โปรเจคและ Library ต่างๆ ที่พัฒนาขึ้นมา Support จะอ้างอิงกับบอร์ดนี้เป็นหลัก และข้อดีอีกอย่างคือ กรณีที่ MCU เสีย ผู้ใช้งานสามารถซื้อมาเปลี่ยนเองได้ง่าย
