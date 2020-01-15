@@ -21,11 +21,30 @@
 
 ![](https://cu.lnwfile.com/8y39qb.jpg)
 
+เชื่อมต่อinternet, โทร, ส่งSMSได้
+
  **GSM, GPRS & GPS Module**
 
  A9G
 
 ![](https://www.elecrow.com/pub/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/a/9/a9g_development_board_1.jpg)
+
+เป็น GSM, GPRS, GPS ในตัวเดียวกัน
+
+ **Battery**
+
+ Panasonic NCR18650BD power 10A 3000mAh 18650 lithium battery (3.7V)
+
+ ![](https://cf.shopee.co.th/file/bba0c68d9720c28fe2ebef47c42c41b2)
+
+ **Battery Charging and Protect**
+
+ 1a lithium battery charging and protect one plate + protection 2-in-1 18650 lithium battery charging board
+
+![](https://j.lnwfile.com/mto91v.jpg)
+
+moduleสำหรับcharge battery li-ion แบบ 18650 และป้องกันbatteryเสียหาย
+
 
 
   1.Arduino Uno R3 R เป็นบอร์ด Arduino ที่ได้รับความนิยมมากที่สุด เนื่องจากราคาไม่แพง ส่วนใหญ่โปรเจคและ Library ต่างๆ ที่พัฒนาขึ้นมา Support จะอ้างอิงกับบอร์ดนี้เป็นหลัก และข้อดีอีกอย่างคือ กรณีที่ MCU เสีย ผู้ใช้งานสามารถซื้อมาเปลี่ยนเองได้ง่าย
