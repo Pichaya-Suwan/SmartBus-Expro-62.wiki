@@ -7,6 +7,8 @@ https://www.figma.com/file/bANwU28D3LhKfRVulGB6ef/Smart-Bus?node-id=0%3A1
 ***
 # Hardware
 
+ทดสอบส่งข้อมูล Integer ขึ้น NETPIE & Firebase โดยใช้ ESP8266
+
 ## **NETPIE**
 
 ![](https://media.discordapp.net/attachments/483617698157428737/669387588515397632/unknown.png)
@@ -27,6 +29,6 @@ https://www.figma.com/file/bANwU28D3LhKfRVulGB6ef/Smart-Bus?node-id=0%3A1
 
    -ข้อมูลเป็นแบบRealtime
 
-   -มีการจัดลำดับข้อมูลสะดวกต่อการจัดการ
+   -มีการจัดลำดับข้อมูลสะดวกต่อการจัดการและนำมาใช้
 
 
