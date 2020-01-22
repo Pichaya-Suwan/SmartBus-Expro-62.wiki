@@ -7,26 +7,26 @@ https://www.figma.com/file/bANwU28D3LhKfRVulGB6ef/Smart-Bus?node-id=0%3A1
 ***
 # Hardware
 
-**NETPIE**
+## **NETPIE**
 
 ![](https://media.discordapp.net/attachments/483617698157428737/669387588515397632/unknown.png)
 
-**ข้อดี**
+* **ข้อดี**
 
--รองรับ datasource หลากหลาย
+   -รองรับ datasource หลากหลาย
 
-**ข้อเสีย**
+* **ข้อเสีย**
 
--มีdelayของข้อมูล
+   -มีdelayของข้อมูล
 
-**Firebase Realtime Database**
+## **Firebase Realtime Database**
 
 ![](https://media.discordapp.net/attachments/483617698157428737/669389687013638168/unknown.png?width=1442&height=658)
 
-ข้อดี
+* **ข้อดี**
 
--ข้อมูลเป็นแบบRealtime
+   -ข้อมูลเป็นแบบRealtime
 
--มีการจัดลำดับข้อมูลสะดวกต่อการจัดการ
+   -มีการจัดลำดับข้อมูลสะดวกต่อการจัดการ
 
 
