@@ -1,5 +1,7 @@
 # Mobile Application
-เริ่มออกแบบแอปเบื้องต้นโดยเริ่มจากหน้าต่าง
+เริ่มออกแบบแอปเบื้องต้นโดยเริ่มจากหน้าต่างแอป ปุ่มต่างๆ เเละมี sliding up
+![](https://cdn.discordapp.com/attachments/483617698157428737/691651621372952706/unknown.png)
+
 
 ***
 # Hardware
