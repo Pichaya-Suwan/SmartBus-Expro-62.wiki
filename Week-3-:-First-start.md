@@ -1,15 +1,17 @@
 # Mobile Application
 เริ่มออกแบบแอปเบื้องต้นโดยเริ่มจากหน้าต่างแอป ปุ่มต่างๆ เเละมี sliding up
-code (xml)
+## code (xml)
 ![](https://cdn.discordapp.com/attachments/483617698157428737/691651621372952706/unknown.png)
 ![](https://cdn.discordapp.com/attachments/483617698157428737/691654594744418484/unknown.png)
 ![](https://cdn.discordapp.com/attachments/483617698157428737/691654686553669732/unknown.png)
 ![](https://cdn.discordapp.com/attachments/483617698157428737/691654777167413318/unknown.png)
 
-Application main
+## Application main
 ![](https://cdn.discordapp.com/attachments/483617698157428737/691653531043758170/unknown.png)
-Sliding up
+## Sliding up and code (java)
 ![](https://media.discordapp.net/attachments/483617698157428737/691653914772373534/unknown.png?width=258&height=522)
+![](https://media.discordapp.net/attachments/483617698157428737/691656107193532506/unknown.png)
+
 
 ***
 # Hardware
