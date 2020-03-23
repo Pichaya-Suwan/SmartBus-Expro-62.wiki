@@ -3,3 +3,5 @@
 
 ***
 # Hardware
+Circuit Diagram
+![Circuit Diagram](https://cdn.discordapp.com/attachments/483617698157428737/691577525553463327/circuitdia.png)
