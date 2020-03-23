@@ -7,5 +7,6 @@
 ![Circuit Diagram](https://cdn.discordapp.com/attachments/483617698157428737/691577525553463327/circuitdia.png)
 **ปัญหาที่พบ :**
 ซิมที่จะนำมาใช้กับModule GSM ที่เป็น2Gหาได้ยาก และModule 3G มีราคาสูง
+***
 **การแก้ปัญหา : **
 ปรับเปลี่ยนมาใช้WiFiในการส่งข้อมูลแทนซึ่งมีBuildinอยู่ในตัวNodeMCUESP8266
