@@ -1,5 +1,7 @@
 # Mobile Application
-
+## Sliding up and code (java)
+![](https://media.discordapp.net/attachments/483617698157428737/691653914772373534/unknown.png?width=258&height=522)
+![](https://media.discordapp.net/attachments/483617698157428737/691656107193532506/unknown.png)
 
 ***
 # Hardware
