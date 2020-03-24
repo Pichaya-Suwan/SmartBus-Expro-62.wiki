@@ -20,7 +20,7 @@ https://www.figma.com/file/bANwU28D3LhKfRVulGB6ef/Smart-Bus?node-id=0%3A1
 ทดสอบส่งข้อมูล Integer ขึ้น NETPIE & Firebase โดยใช้ ESP8266
 
 **CODE**
-```
+```C
 #include <ESP8266WiFi.h>
 #include <MicroGear.h>
 #include <BH1750FVI.h>
