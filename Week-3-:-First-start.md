@@ -12,10 +12,12 @@
 ![](https://media.discordapp.net/attachments/483617698157428737/691653914772373534/unknown.png?width=258&height=522)
 ![](https://media.discordapp.net/attachments/483617698157428737/691656107193532506/unknown.png)
 
+## รูปแบบDatabaseที่เก็บข้อมูลตำแหน่งป้ายรถบนFirebase Firestore
+![](https://media.discordapp.net/attachments/483617698157428737/692009126816907264/unknown.png?width=1362&height=677)
 
 ***
 # Hardware
-**Circuit Diagram**
+## **Circuit Diagram**
 ![Circuit Diagram](https://cdn.discordapp.com/attachments/483617698157428737/691577525553463327/circuitdia.png)
 **ปัญหาที่พบ :**
 ซิมที่จะนำมาใช้กับModule GSM ที่เป็น2Gหาได้ยาก และModule 3G มีราคาสูง
