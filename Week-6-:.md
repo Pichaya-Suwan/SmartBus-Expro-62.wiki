@@ -12,9 +12,15 @@
 ![](https://scontent.fbkk9-2.fna.fbcdn.net/v/t1.15752-9/90246715_163671688047295_8206096457132933120_n.png?_nc_cat=109&_nc_sid=b96e70&_nc_eui2=AeEANGO0Hs0qZGwyO4Pry1vTSOo4oHEkzyw5c98eXEbeOhU-VSxNXzN_NbwK7WBni-ZQru_AfXWZSXxD3gCwEhc6WMjFceI9JsCm4kHHYasU_w&_nc_ohc=NQoTGb0lLeAAX-isHZR&_nc_ht=scontent.fbkk9-2.fna&oh=fa83776cb812df3e14d1429e30f569e2&oe=5E9EFD0A)
 
 1.ส่วนของตัวcodeขั้นแรกเราได้import osเข้ามา เพื่อทำการเรียกไฟล์หรือเขียนไฟล์
+
 2.เราใช้library pyrebase เพื่อจะสามารถติดต่อกับตัวfirebase 
+
 3.เชื่อมต่อกับfirebase ด้วยการนำข้อมูลconfigเข้ามา และทำการดึงค่าconfigเพื่อติดต่อกับฐานข้อมูล
+
 4.ใช้ลูปwhileเพื่อสามารถรับค่าที่ส่งมาได้เรื่อยๆ
+
 5.เพิ่มชื่อไฟล์ที่จะเก็บค่าลงไปและกำหนดข้อมูลของbusไว้ โดยจะมีค่าของ date,ค่าของlatlng  และค่าของtime
+
 6เราจะส่งค่าที่รับมาลงในไฟล์ที่กำหนดไว้
+
 7.เราจะทำให้ค่าที่รับมารับช้าลงด้วยคำสั่ง time.sleep
