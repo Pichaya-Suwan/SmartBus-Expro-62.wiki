@@ -199,4 +199,8 @@ void displayInfo()
 }
 ```
 
+**รูปแบบDataที่ถูกส่งขึ้นFirebase**
+
+![](https://cdn.discordapp.com/attachments/483617698157428737/692007646290640946/unknown.png)
+
 
