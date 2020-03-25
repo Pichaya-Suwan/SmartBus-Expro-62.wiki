@@ -1,5 +1,22 @@
 # Mobile Application
+มาสารถที่จะนำค่า Direction จากตำแหน่งสองตำแหน่งมาใช้งานได้
+โดยขั้นตอนแรกจะเป็นการค่า Lat Long มาทำให้เป็น URL สำหรับ Google map
 
+![](https://cdn.discordapp.com/attachments/483617698157428737/692215911284867134/unknown.png)
+
+จากนั้นจะเข้าสู่กระบวนการแปลงลิงค์ Google ให้เป็น JSON ตาม method ต่างๆ
+
+![](https://media.discordapp.net/attachments/483617698157428737/692215986887327784/unknown.png?width=507&height=523)
+
+![](https://cdn.discordapp.com/attachments/483617698157428737/692216054876733541/unknown.png)
+
+![](https://cdn.discordapp.com/attachments/483617698157428737/692216480959430697/unknown.png)
+
+![](https://cdn.discordapp.com/attachments/483617698157428737/692216537599180911/unknown.png)
+
+ผลลัพธ์ที่ได้
+
+![](https://cdn.discordapp.com/attachments/483617698157428737/692217703850573840/unknown.png)
 
 ***
 # Hardware
