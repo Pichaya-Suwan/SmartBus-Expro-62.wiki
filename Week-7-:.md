@@ -1,5 +1,23 @@
 # Mobile Application
+หลังจากที่เราสามารถวาด Direction ได้เเล้วจากนั้นจะทำการ get ค่า distance และ time
+**การดึงค่า distance**
+![](https://media.discordapp.net/attachments/483617698157428737/692216480959430697/unknown.png?width=636&height=523)
 
+ในส่วนของเวลานี้จะทำการสมมติว่า รถที่ความเร็ว 30 km/h เพราะ... 
+1. direction ที่กำหนดนั้นเป็นการวาดด้วย walking mode เหตุผลที่ต้องใช้โหมดนี้เพราะมีบางจุดที่รถนั้นไม่สามารถที่จะ Uturn ได้หากเราใช้ driver mode
+1. การใช้ walking mode จะยังสามารถได้ distance เท่ากับ driving mode แต่ที่ต่างกันคือเวลาเพราะ ความเร็วของรถกับความของการเดินยังไงก็ต้องเกิดความแตกต่าง
+
+**Walking mode**
+
+![](https://media.discordapp.net/attachments/483617698157428737/692226125186727966/unknown.png)
+
+**Driving mode**
+
+![](https://cdn.discordapp.com/attachments/483617698157428737/692226246624673822/unknown.png)
+
+จากนั้นเราจะทำให้ map เกิดการอัปเดตตลอดเวลาโดยการใช้ Libraly คือ timer เพื่อวนลูปแบบไม่ให้ลูปมันเร็วจนเกินไป
+
+![](https://cdn.discordapp.com/attachments/483617698157428737/692229581578436608/unknown.png)
 
 ***
 # Hardware
