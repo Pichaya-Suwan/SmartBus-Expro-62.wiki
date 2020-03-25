@@ -1,5 +1,16 @@
 # Mobile Application
+สามารถนำดึงข้อมูลจาก firebase มาใช้ได้
+**Implementation**
 
+![](https://cdn.discordapp.com/attachments/483617698157428737/692195401499148348/unknown.png)
+
+* **firebase -> bus stop**
+
+![](https://media.discordapp.net/attachments/483617698157428737/692071585582153848/unknown.png)
+
+* **firebase -> bus**
+
+![](https://cdn.discordapp.com/attachments/483617698157428737/692071570411356171/unknown.png)
 
 ***
 # Hardware
